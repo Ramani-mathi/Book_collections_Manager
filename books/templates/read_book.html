@@ -1,0 +1,57 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Book Collection</title>
+    <link rel="stylesheet" href="{% static 'book_form.css' %}">
+</head>
+<body>
+
+    <div class="list-container">
+        <h2>My Book Collections</h2>
+        <p class="subtitle">Manage and explore your books</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Book Title</th>
+                    <th>Author</th>
+                    <th>Category</th>
+                    <th>Published Year</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for book in bookdetails %}
+                <tr>
+                    <td>{{ book.booktitle }}</td>
+                    <td>{{ book.bookauthor }}</td>
+                    <td>{{ book.bookcategory }}</td>
+                    <td>{{ book.bookyear }}</td>
+
+                    <td class="actions">
+                        <a href="{% url 'update-book' book.id %}"
+                           class="edit-btn">Edit</a>
+
+                        <a href="{% url 'delete-book' book.id %}"
+                           class="delete-btn">Delete</a>
+                    </td>
+                </tr>
+
+                {% empty %}
+                <tr>
+                    <td colspan="5" class="empty-message">
+                        No books available. Add your first book!
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

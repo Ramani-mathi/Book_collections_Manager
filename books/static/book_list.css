@@ -1,0 +1,108 @@
+/* Available Books page */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 5%;
+    min-height: 100vh;
+    background: #F1F5F9;
+    font-family: Arial, sans-serif;
+    color: #1E293B;
+}
+
+h2 {
+    margin: 0 0 24px;
+    color: #172554;
+    font-size: 28px;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    overflow: hidden;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.08);
+}
+
+th, td {
+    padding: 15px 18px;
+    text-align: left;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+th {
+    background: #172554;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+td {
+    font-size: 14px;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover td {
+    background: #F8FAFC;
+}
+
+/* Edit and Delete links inside the existing buttons */
+td button {
+    padding: 0;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    cursor: pointer;
+}
+
+td button a {
+    display: inline-block;
+    padding: 8px 13px;
+    border-radius: 6px;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+td:nth-last-child(2) button a {
+    background: #4F46E5;
+}
+
+td:nth-last-child(2) button a:hover {
+    background: #3730A3;
+}
+
+td:last-child button a {
+    background: #DC2626;
+}
+
+td:last-child button a:hover {
+    background: #B91C1C;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    th, td {
+        padding: 12px;
+    }
+}

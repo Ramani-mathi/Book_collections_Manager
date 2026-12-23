@@ -1,0 +1,39 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Book</title>
+    <link rel="stylesheet" href="{% static 'book_form.css' %}">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Update Book </h2>
+        <p class="subtitle">Make changes to your book details</p>
+
+        <form method="POST">
+            {% csrf_token %}
+            <label for="book_title">Book Title</label>
+            <input type="text" name="book_title" id="book_title"
+                   value="{{ details.booktitle }}" required>
+
+            <label for="book_author">Author</label>
+            <input type="text" name="book_author" id="book_author"
+                   value="{{ details.bookauthor }}" required>
+
+            <label for="book_category">Category</label>
+            <input type="text" name="book_category" id="book_category"
+                   value="{{ details.bookcategory }}" required>
+
+            <label for="book_year">Published Year</label>
+            <input type="number" name="book_year" id="book_year"
+                   value="{{ details.bookyear }}" required>
+            <button type="submit">Save Changes</button>
+        </form>
+    </div>
+
+</body>
+</html>

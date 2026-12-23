@@ -1,0 +1,40 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Book</title>
+    <link rel="stylesheet" href="{% static 'book_form.css' %}">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Add a New Book</h2>
+        <p class="subtitle">Add a book to your personal collection</p>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <label for="book_title">Book Title</label>
+            <input type="text" name="book_title" id="book_title"
+                   placeholder="Enter book title" required>
+
+            <label for="book_author">Author</label>
+            <input type="text" name="book_author" id="book_author"
+                   placeholder="Enter author name" required>
+
+            <label for="book_category">Category</label>
+            <input type="text" name="book_category" id="book_category"
+                   placeholder="Enter book category" required>
+
+            <label for="book_year">Published Year</label>
+            <input type="number" name="book_year" id="book_year"
+                   placeholder="Enter published year" required>
+
+            <button type="submit">Add Book</button>
+        </form>
+    </div>
+
+</body>
+</html>
