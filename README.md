@@ -20,7 +20,10 @@ Technologies Used
 - Backend: Python, Django
 - Database: MongoDB
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> f18b2f1d5db8fa522d2937d57d69ff3433ede6cf
 Installation and Setup
 
 1. Clone the repository:
@@ -30,6 +33,7 @@ Installation and Setup
 2. Navigate to the project directory:
 
    cd BookCollections
+<<<<<<< HEAD
 
 3. Create a virtual environment:
 
@@ -54,9 +58,40 @@ Installation and Setup
 8. Open your browser and visit:
 
    http://127.0.0.1:8000/
+=======
+  
+4. Create a virtual environment:
+
+   python -m venv venv
+
+5. Activate the virtual environment:
+
+   venv\Scripts\activate
+
+6. Install the dependencies:
+
+   pip install -r requirements.txt
+
+   
+8. Run database migrations:
+
+   python manage.py migrate
+
+9. Start the development server:
+
+   python manage.py runserver
+
+10. Open your browser and visit:
+
+    http://127.0.0.1:8000/
+>>>>>>> f18b2f1d5db8fa522d2937d57d69ff3433ede6cf
 
 Author
 
 Ramani
 
+<<<<<<< HEAD
 M.Sc Computer Science Student
+=======
+M.Sc Computer Science Student
+>>>>>>> f18b2f1d5db8fa522d2937d57d69ff3433ede6cf
